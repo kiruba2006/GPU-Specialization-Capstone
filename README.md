@@ -73,3 +73,14 @@ Compile the CUDA program:
 
 ```bash
 nvcc -O2 -std=c++17 main.cu -o image_processor
+```
+
+## Conclusion
+
+This project successfully demonstrates GPU-accelerated image processing using NVIDIA CUDA.
+
+It implements RGB-to-grayscale conversion and Sobel edge detection using CUDA kernels. The project processes multiple images in a single execution and compares CPU and GPU performance.
+
+Through this project, we gained practical experience in CUDA programming, GPU memory management, parallel processing, performance measurement, and correctness validation.
+
+Future improvements may include processing larger datasets, optimizing CUDA kernels, and exploring additional image processing techniques.
