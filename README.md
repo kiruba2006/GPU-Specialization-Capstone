@@ -69,17 +69,49 @@ CPU and GPU outputs are compared to validate correctness.
 
 ## 8. Project Execution
 
-Compile the CUDA program:
+### Compile the CUDA program
 
 ```bash
 nvcc -O2 -std=c++17 main.cu -o image_processor
 ```
 
-## Conclusion
+### Run the program
 
-This project successfully demonstrates GPU-accelerated image processing using NVIDIA CUDA.
+```bash
+./image_processor ppm_images output_images
+```
 
-It implements RGB-to-grayscale conversion and Sobel edge detection using CUDA kernels. The project processes multiple images in a single execution and compares CPU and GPU performance.
+### Run using the shell script
+
+```bash
+chmod +x run.sh
+./run.sh
+```
+
+The program processes all PPM images in the input directory and generates grayscale and Sobel edge-detected images.
+
+## 9. Performance Analysis
+
+The project records CPU and GPU execution times for each input image.
+
+Performance measurements are stored in `results/performance.csv` and visualized using a performance comparison graph.
+
+The GPU execution time includes CUDA processing and memory transfer overhead. Actual performance depends on image dimensions and hardware.
+
+## 10. Output Files
+
+- `output_images/grayscale/` – Grayscale images.
+- `output_images/edges/` – Sobel edge-detected images.
+- `results/performance.csv` – CPU and GPU timing results.
+- `results/execution.log` – Program execution details.
+- `results/performance_graph.png` – Performance comparison graph.
+- `results/correctness_validation.txt` – CPU and GPU correctness results.
+
+## 11. Conclusion
+
+This project demonstrates GPU-based image processing using NVIDIA CUDA.
+
+It implements RGB-to-grayscale conversion and Sobel edge detection using CUDA kernels. Multiple images are processed in a single execution, and CPU and GPU results are compared for correctness and performance.
 
 Through this project, we gained practical experience in CUDA programming, GPU memory management, parallel processing, performance measurement, and correctness validation.
 
