@@ -1,0 +1,7 @@
+Processed: "03_flower.ppm" | CPU: 29.6868 ms | GPU: 3.96998 ms | Speedup: 7.47782x
+Processed: "02_landscape.ppm" | CPU: 24.0632 ms | GPU: 3.25357 ms | Speedup: 7.39593x
+Processed: "04_city.ppm" | CPU: 28.5609 ms | GPU: 3.57789 ms | Speedup: 7.98262x
+Processed: "01_dog.ppm" | CPU: 28.9718 ms | GPU: 3.65773 ms | Speedup: 7.92071x
+
+Total images processed: 4
+Results saved in: "output_images"

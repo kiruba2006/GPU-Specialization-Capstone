@@ -1,0 +1,7 @@
+Correctness Check: Grayscale mismatches = 46 | Edge mismatches = 232\nProcessed: "03_flower.ppm" | CPU: 27.9767 ms | GPU: 3.81613 ms | Speedup: 7.33117x
+Correctness Check: Grayscale mismatches = 1007 | Edge mismatches = 4497\nProcessed: "02_landscape.ppm" | CPU: 24.7602 ms | GPU: 3.04666 ms | Speedup: 8.12702x
+Correctness Check: Grayscale mismatches = 35901 | Edge mismatches = 14148\nProcessed: "04_city.ppm" | CPU: 27.2667 ms | GPU: 3.43658 ms | Speedup: 7.93427x
+Correctness Check: Grayscale mismatches = 255 | Edge mismatches = 1255\nProcessed: "01_dog.ppm" | CPU: 27.8033 ms | GPU: 3.38634 ms | Speedup: 8.21043x
+
+Total images processed: 4
+Results saved in: "output_images"
