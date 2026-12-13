@@ -1,0 +1,33 @@
+
+GPU IMAGE PROCESSING USING CUDA
+================================
+
+PROJECT OBJECTIVE:
+To accelerate image processing using NVIDIA CUDA GPU technology.
+
+INPUT DATASET:
+Four real-world images:
+1. Dog
+2. Landscape
+3. Flower
+4. City
+
+GPU HARDWARE:
+NVIDIA Tesla T4.
+
+PROCESSING OPERATIONS:
+1. RGB to Grayscale Conversion.
+2. Sobel Edge Detection.
+
+CUDA KERNELS:
+1. grayscaleKernel()
+2. sobelKernel()
+
+PERFORMANCE ANALYSIS:
+CPU and GPU execution times are compared
+to evaluate image processing performance.
+
+PROJECT OUTCOME:
+The project demonstrates GPU-based image processing,
+batch execution, edge detection, grayscale conversion,
+and CPU versus GPU performance comparison.
